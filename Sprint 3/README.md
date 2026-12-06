@@ -15,9 +15,8 @@ Aplikasi web toko pakaian thrift berbasis **HTML, CSS, dan JavaScript murni** (t
 
 ## Menjalankan aplikasi
 
-Cara termudah: buka `index.html` di browser. 
+[Closet Girls Thriftshop](https://rplunit052026.github.io/kelompok-3_sprint-2/)
 
-Alur awal: **Daftar akun → Login → Pilih produk → Keranjang → Checkout**.
 
 ## Menjalankan test
 
