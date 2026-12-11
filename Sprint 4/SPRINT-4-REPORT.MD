@@ -51,8 +51,6 @@
 
 Tidak ditemukan bug fungsional penghambat pada alur utama yang diuji. Catatan konfigurasi dan penyempurnaan lanjutan dicatat pada `Sprint 4/bug-reports/BUG-REPORT.md`:
 - **Penggantian Nomor WhatsApp Admin (`NOTE-01`):** Nomor `+62 812-3456-7890` pada layar konfirmasi WhatsApp masih berupa nomor uji/*placeholder* dan akan diperbarui ke nomor WhatsApp admin resmi **Closet Girls** pada *source code* sebelum/saat operasional penuh.
-- **Kebersihan Layar Dokumentasi (`NOTE-02`):** Beberapa *screenshot* pengujian menampilkan *watermark* *"Activate Windows"* di sudut kanan bawah; disarankan memakai layar bersih tanpa *watermark* untuk dokumentasi presentasi final bila diperlukan.
-
 ---
 
 ## 5. Batasan Sistem & Catatan Operasional
